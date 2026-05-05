@@ -1,6 +1,7 @@
 👋 Hi, I'm Yash Agrawal
 
 🚀 Angular Technical Lead | Full Stack Developer
+
 💡 Building scalable ERP systems, mobile apps & modern web solutions
 
 🧠 About Me
