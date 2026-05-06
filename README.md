@@ -41,8 +41,8 @@ Git | GitHub | Postman | Firebase
 
 
 🌐 Connect With Me
-* 💼 LinkedIn: https://www.linkedin.com/in/theyashagrawal/
-* 📧 Email: devops.yasha@gmail.com
+* 💼 LinkedIn : https://www.linkedin.com/in/theyashagrawal/
+* 📧 Email : devops.yasha@gmail.com
 * Portfolio : https://yashagrawal12.netlify.app/
 
 
